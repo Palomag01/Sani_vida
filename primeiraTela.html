@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaniVida</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c2fa8;
+  padding: 15px 40px;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  color: #fff;
+}
+
+.navbar nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-outline {
+  background: #fff;
+  color: #2c2fa8;
+}
+
+.btn-filled {
+  background: #f9f6f6;
+  color: #2c2fa8;
+}
+
+/* Layout principal */
+.container {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+/* Esquerda */
+.left {
+  flex: 1;
+  background: url"CapituraDeTela";
+  position: relative;
+}
+
+.left .overlay {
+  background: rgba(22, 21, 21, 0.6);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.left h1 {
+  font-size: 2rem;
+  max-width: 400px;
+  text-align: left;
+  color: #f9f6f6;
+  font-weight: bold;
+}
+
+/* Direita */
+.right {
+  flex: 0.6;
+  background: #2c2fa8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 80%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.logo-img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.forgot {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #ddd;
+  margin-bottom: 15px;
+  text-decoration: none;
+}
+
+.btn-login {
+  background: #4aa8ff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.divider {
+  margin: 20px 0;
+  font-size: 14px;
+  color: #fff;
+}
+
+.btn-google, .btn-qr {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid #fff;
+  background: transparent;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">@SaniVida</div>
+    <nav>
+      <a href="#">Sobre</a>
+      <a href="#">Denúncia</a>
+      <a href="#">Notícias</a>
+    </nav>
+    <div class="nav-buttons">
+      <button class="btn-outline">Entrar</button>
+      <button class="btn-filled">Cadastre-se</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- Esquerda -->
+    <section class="left">
+        <div class="overlay">
+            <img src="CapturaDeTela.png" alt="Imagem Principal" width="900" height="615">
+            
+      </div>
+    </section>
+
+    <!-- Direita -->
+    <section class="right">
+      <div class="login-box">
+        <img src="SaniVida SemFundo.png" alt="Logo da empresa" width="200" height="180">
+        <h2>Bem vindo(a)<br> ao SaniVida</h2>
+
+        <form>
+          <input type="text" placeholder="Email ou telefone">
+          <input type="password" placeholder="Senha">
+          <a href="#" class="forgot">Esqueceu a senha?</a>
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <div class="divider">OU</div>
+
+        <button class="btn-google">Continuar com o Google</button>
+        <button class="btn-qr">Usar Código Qr</button>
+        </div>
+    </section>
+  </main>
+</body>
+</html>
+
+
